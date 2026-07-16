@@ -1,0 +1,1 @@
+Developed an interactive Dairy Goods Analysis Dashboard using Power BI to analyze sales performance, product demand, customer trends, and profitability across various dairy products. The dashboard provides actionable insights through KPIs, dynamic filters, and visual reports, enabling data-driven decision-making for inventory management and business growth.
